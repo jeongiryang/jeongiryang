@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">정이량&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 26, Total Commits  (last year) : 2076, Total PRs: 815, Total Issues: 413, Contributed to (last year): 4</desc>
+        <desc id="descId">Total Stars Earned: 26, Total Commits  (last year) : 2442, Total PRs: 815, Total Issues: 413, Contributed to (last year): 4</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 68.3391680905527;
+        stroke-dashoffset: 68.25467430477283;
       }
     }
   
@@ -173,7 +173,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >2.1k</text>
+      >2.4k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
