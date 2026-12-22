@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290" role="img" aria-labelledby="source-title source-description">
   <title id="source-title">Repository code size</title>
-  <desc id="source-description">WAVE: 76754 code lines at 5b27317; CBT OMR: 1090 code lines at 3b749aa; Sagaksagak: 70668 code lines at 389d853; CWNU Community: 11379 code lines at b3b78fd; Smart Portal: 3704 code lines at 0182723; OpenGL House: 1490 code lines at c345aa6; DFS Animation: 422 code lines at ebd0a9a</desc>
+  <desc id="source-description">WAVE: 77052 code lines at 9ca4b15; CBT OMR: 1090 code lines at 3b749aa; Sagaksagak: 70668 code lines at 389d853; CWNU Community: 11379 code lines at b3b78fd; Smart Portal: 3704 code lines at 0182723; OpenGL House: 1490 code lines at c345aa6; DFS Animation: 422 code lines at ebd0a9a</desc>
   <rect width="600" height="290" rx="12" fill="#ffffff"/>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
   <text x="24" y="30" fill="#1f2328" font-size="18" font-weight="600">Repository code</text>
   <text x="24" y="64" fill="#1f2328" font-size="12">WAVE</text>
   <rect x="160" y="55" width="342" height="9" rx="4.5" fill="#eaeef2"/>
   <rect x="160" y="55" width="342" height="9" rx="4.5" fill="#0969da"/>
-  <text x="576" y="64" text-anchor="end" fill="#1f2328" font-size="12">76,754</text>
+  <text x="576" y="64" text-anchor="end" fill="#1f2328" font-size="12">77,052</text>
   <text x="24" y="94" fill="#1f2328" font-size="12">CBT OMR</text>
   <rect x="160" y="85" width="342" height="9" rx="4.5" fill="#eaeef2"/>
-  <rect x="160" y="85" width="4.9" height="9" rx="4.5" fill="#0969da"/>
+  <rect x="160" y="85" width="4.8" height="9" rx="4.5" fill="#0969da"/>
   <text x="576" y="94" text-anchor="end" fill="#1f2328" font-size="12">1,090</text>
   <text x="24" y="124" fill="#1f2328" font-size="12">Sagaksagak</text>
   <rect x="160" y="115" width="342" height="9" rx="4.5" fill="#eaeef2"/>
-  <rect x="160" y="115" width="314.9" height="9" rx="4.5" fill="#0969da"/>
+  <rect x="160" y="115" width="313.7" height="9" rx="4.5" fill="#0969da"/>
   <text x="576" y="124" text-anchor="end" fill="#1f2328" font-size="12">70,668</text>
   <text x="24" y="154" fill="#1f2328" font-size="12">CWNU Community</text>
   <rect x="160" y="145" width="342" height="9" rx="4.5" fill="#eaeef2"/>
-  <rect x="160" y="145" width="50.7" height="9" rx="4.5" fill="#0969da"/>
+  <rect x="160" y="145" width="50.5" height="9" rx="4.5" fill="#0969da"/>
   <text x="576" y="154" text-anchor="end" fill="#1f2328" font-size="12">11,379</text>
   <text x="24" y="184" fill="#1f2328" font-size="12">Smart Portal</text>
   <rect x="160" y="175" width="342" height="9" rx="4.5" fill="#eaeef2"/>
-  <rect x="160" y="175" width="16.5" height="9" rx="4.5" fill="#0969da"/>
+  <rect x="160" y="175" width="16.4" height="9" rx="4.5" fill="#0969da"/>
   <text x="576" y="184" text-anchor="end" fill="#1f2328" font-size="12">3,704</text>
   <text x="24" y="214" fill="#1f2328" font-size="12">OpenGL House</text>
   <rect x="160" y="205" width="342" height="9" rx="4.5" fill="#eaeef2"/>
@@ -33,6 +33,6 @@
   <rect x="160" y="235" width="342" height="9" rx="4.5" fill="#eaeef2"/>
   <rect x="160" y="235" width="1.9" height="9" rx="4.5" fill="#0969da"/>
   <text x="576" y="244" text-anchor="end" fill="#1f2328" font-size="12">422</text>
-  <text x="576" y="275" text-anchor="end" fill="#59636e" font-size="11">2026-10-20</text>
+  <text x="576" y="275" text-anchor="end" fill="#59636e" font-size="11">2026-12-22</text>
   </g>
 </svg>

@@ -5,11 +5,11 @@
     {
       "repo": "jeongiryang/wave-barrier-free-gyeongnam",
       "name": "WAVE",
-      "head": "5b27317ebd316041beec515ec89387e72473e253",
-      "code": 76754,
-      "comment": 5180,
-      "blank": 4880,
-      "files": 1251,
+      "head": "9ca4b151a38dcc79c588b5ff7d79a8c885c26450",
+      "code": 77052,
+      "comment": 5217,
+      "blank": 4892,
+      "files": 1253,
       "languages": [
         {
           "name": "CSS",
@@ -20,10 +20,10 @@
         },
         {
           "name": "JavaScript",
-          "code": 6930,
-          "comment": 998,
-          "blank": 513,
-          "files": 161
+          "code": 6997,
+          "comment": 1008,
+          "blank": 517,
+          "files": 162
         },
         {
           "name": "Python",
@@ -41,10 +41,10 @@
         },
         {
           "name": "TypeScript",
-          "code": 60595,
-          "comment": 3513,
-          "blank": 3637,
-          "files": 958
+          "code": 60826,
+          "comment": 3540,
+          "blank": 3645,
+          "files": 959
         }
       ]
     },
@@ -234,5 +234,5 @@
       ]
     }
   ],
-  "measuredAt": "2026-10-20T05:33:19.861Z"
+  "measuredAt": "2026-12-22T23:10:04.262Z"
 }
